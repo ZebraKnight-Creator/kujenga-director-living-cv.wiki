@@ -40,7 +40,6 @@ This profile reflects how the Director is meant to operate, not a corporate HR d
 - High tolerance for ambiguity  
 - Ability to architect new structures from zero  
 
-You can refine these anytime.
 
 ---
 
